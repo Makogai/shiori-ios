@@ -17,11 +17,11 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.21.3",
-          "buildVersion": "61",
-          "date": "2026-11-30T09:10:33Z",
-          "localizedDescription": "## Yorin 0.21.3 (61): A proper hello\n\n- **Animated launch:** the Crescent O sweeps into place with its star when Yorin starts, then hands off to the app. It plays only on a fresh start, never slows startup, and becomes a quick fade with Reduce Motion.\n- If you still see the old launch screen, iOS has cached it: it updates after a restart of the phone or a reinstall.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.21.3-61/Yorin-Friends.ipa",
+          "version": "0.22.0",
+          "buildVersion": "62",
+          "date": "2026-11-30T09:42:13Z",
+          "localizedDescription": "## Yorin 0.22.0 (62)\n\n- **Updates show in SideStore:** from this release on, every update has a new version number, so SideStore lists it under Updates by itself.\n- Everything from 0.21.3 (61): the animated launch, Sub/Dub per title, MKV and styled subtitles.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.0-62/Yorin-Friends.ipa",
           "size": 38467448,
           "minOSVersion": "17.0"
         }
