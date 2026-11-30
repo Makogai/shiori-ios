@@ -18,11 +18,11 @@
       "versions": [
         {
           "version": "0.21.3",
-          "buildVersion": "60",
-          "date": "2026-11-30T07:39:17Z",
-          "localizedDescription": "## Yorin 0.21.3 (60): Sub or Dub, your way\n\n- **Sub | Dub next to Play:** pick Sub or Dub on the anime page and every episode plays that way, including on HiAnime and AniKoto. If an episode has no dub, Yorin says so and plays the sub.\n- **Quick switch in the player:** Audio & Subtitles opens with a Sub / Dub switch that keeps your place. On streams with several audio tracks the right one starts on its own.\n- **Play means Play:** a paused video shows Play, not a loading spinner, and never starts by itself after a seek, a reload or coming back to the app.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.21.3-60/Yorin-Friends.ipa",
-          "size": 38451861,
+          "buildVersion": "61",
+          "date": "2026-11-30T09:10:33Z",
+          "localizedDescription": "## Yorin 0.21.3 (61): A proper hello\n\n- **Animated launch:** the Crescent O sweeps into place with its star when Yorin starts, then hands off to the app. It plays only on a fresh start, never slows startup, and becomes a quick fade with Reduce Motion.\n- If you still see the old launch screen, iOS has cached it: it updates after a restart of the phone or a reinstall.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.21.3-61/Yorin-Friends.ipa",
+          "size": 38467448,
           "minOSVersion": "17.0"
         }
       ]
