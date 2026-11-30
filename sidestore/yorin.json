@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.0",
-          "buildVersion": "62",
-          "date": "2026-11-30T09:42:13Z",
-          "localizedDescription": "## Yorin 0.22.0 (62)\n\n- **Updates show in SideStore:** from this release on, every update has a new version number, so SideStore lists it under Updates by itself.\n- Everything from 0.21.3 (61): the animated launch, Sub/Dub per title, MKV and styled subtitles.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.0-62/Yorin.ipa",
-          "size": 32194141,
+          "version": "0.22.1",
+          "buildVersion": "63",
+          "date": "2026-11-30T12:34:02Z",
+          "localizedDescription": "## Yorin 0.22.1 (63): A new way to Browse\n\n- **Modern Browse:** a featured carousel with blurred art, \"Jump back in\" for your last read, shelves from your sources, the airing schedule for anime, and pinned sources. Turn it on from the … menu in Browse or Settings › Browse › Browse style. Traditional stays exactly as it was.\n- **Customize Browse:** show, hide and reorder sections, choose which sources get a shelf (Popular or Latest), card style and cover size, and the carousel, separately for Manga, Anime and Movies & TV.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.1-63/Yorin.ipa",
+          "size": 32745177,
           "minOSVersion": "17.0"
         }
       ]
