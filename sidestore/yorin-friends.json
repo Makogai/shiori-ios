@@ -1,0 +1,32 @@
+{
+  "name": "Yorin Friends",
+  "identifier": "com.makogai.yorin.source.yorin-friends",
+  "subtitle": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
+  "description": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
+  "iconURL": "https://raw.githubusercontent.com/Makogai/shiori-ios/main/sidestore/yorin-icon.png",
+  "website": "https://github.com/Makogai/shiori-ios",
+  "tintColor": "#6E56CF",
+  "apps": [
+    {
+      "name": "Yorin Friends",
+      "bundleIdentifier": "com.makogai.Yorin.Friends",
+      "developerName": "Makogai",
+      "subtitle": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
+      "localizedDescription": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
+      "iconURL": "https://raw.githubusercontent.com/Makogai/shiori-ios/main/sidestore/yorin-icon.png",
+      "tintColor": "#6E56CF",
+      "versions": [
+        {
+          "version": "0.21.3",
+          "buildVersion": "60",
+          "date": "2026-11-30T07:39:17Z",
+          "localizedDescription": "## Yorin 0.21.3 (60): Sub or Dub, your way\n\n- **Sub | Dub next to Play:** pick Sub or Dub on the anime page and every episode plays that way, including on HiAnime and AniKoto. If an episode has no dub, Yorin says so and plays the sub.\n- **Quick switch in the player:** Audio & Subtitles opens with a Sub / Dub switch that keeps your place. On streams with several audio tracks the right one starts on its own.\n- **Play means Play:** a paused video shows Play, not a loading spinner, and never starts by itself after a seek, a reload or coming back to the app.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.21.3-60/Yorin-Friends.ipa",
+          "size": 38451861,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
