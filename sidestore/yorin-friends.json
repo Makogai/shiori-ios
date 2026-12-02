@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.2",
-          "buildVersion": "64",
-          "date": "2026-11-30T17:12:39Z",
-          "localizedDescription": "## Yorin 0.22.2 (64)\n\n- **English titles:** Settings › Library › English titles shows anime and manga by their English name everywhere (library, pages, history, updates, downloads, notifications), from your AniList or MyAnimeList link. Search finds either name.\n- **Simkl login fixed:** Simkl changed how apps log in; Yorin now uses the new code-based login.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.2-64/Yorin-Friends.ipa",
-          "size": 39089092,
+          "version": "0.22.3",
+          "buildVersion": "65",
+          "date": "2026-12-02T08:54:23Z",
+          "localizedDescription": "## Yorin 0.22.3 (65)\n\n- **Anime seasons:** anime pages show S1 · S2 · S3 · Movie above the episodes, built from AniList. Tap a season to load it from the same source; episode numbers restart per season. Settings › Library can group a show's seasons into one card.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.3-65/Yorin-Friends.ipa",
+          "size": 39242986,
           "minOSVersion": "17.0"
         }
       ]
