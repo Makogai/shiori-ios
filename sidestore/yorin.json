@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.5",
-          "buildVersion": "67",
-          "date": "2026-12-02T12:17:01Z",
-          "localizedDescription": "## Yorin 0.22.5 (67)\n\n- **Send to TV:** Settings › Send to TV scans the QR code on Yorin for Android TV and sends your library, progress, tracker logins, Stremio add-ons and sources over Wi-Fi.\n- **Anime search with AniList:** a Catalog row from AniList comes first; its pages play from your sources and your Stremio add-ons. \"Match with AniList\" for titles found through a source.\n- **Watching from:** pick which source a show plays from, next to Play or in the player's Sources; it's remembered.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.5-67/Yorin.ipa",
-          "size": 33200215,
+          "version": "0.22.6",
+          "buildVersion": "68",
+          "date": "2026-12-02T16:17:52Z",
+          "localizedDescription": "## Yorin 0.22.6 (68)\n\n- **Yorin account (beta):** Settings › Yorin account. Sign in with Google or Discord to back up your library and keep reading and watching progress in sync with your other devices: iPhone, iPad, Android, TV and desktop.\n- **Approve a sign-in:** scan the QR code on your TV, computer or another phone to sign it in, no password typing. Or sign this device in from another phone.\n- **Friends:** add friends by code, recommend titles from any title page's menu, and see an inbox of what friends sent you and, if they share it, what they're watching.\n- **Your data, your call:** export everything or delete your account anytime. Tracker logins and add-ons never leave your device.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.6-68/Yorin.ipa",
+          "size": 33739293,
           "minOSVersion": "17.0"
         }
       ]
