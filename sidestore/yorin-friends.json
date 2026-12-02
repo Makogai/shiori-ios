@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.4",
-          "buildVersion": "66",
-          "date": "2026-12-02T09:49:25Z",
-          "localizedDescription": "## Yorin 0.22.4 (66)\n\n- **Stremio add-ons for anime:** add-ons like Torrentio can now serve anime episodes too, per season. Anime › Sources lists your add-ons with a \"Use for anime\" switch; streams show up next to your anime sources, marked Sub or Dub.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.4-66/Yorin-Friends.ipa",
-          "size": 39284809,
+          "version": "0.22.5",
+          "buildVersion": "67",
+          "date": "2026-12-02T12:17:01Z",
+          "localizedDescription": "## Yorin 0.22.5 (67)\n\n- **Send to TV:** Settings › Send to TV scans the QR code on Yorin for Android TV and sends your library, progress, tracker logins, Stremio add-ons and sources over Wi-Fi.\n- **Anime search with AniList:** a Catalog row from AniList comes first; its pages play from your sources and your Stremio add-ons. \"Match with AniList\" for titles found through a source.\n- **Watching from:** pick which source a show plays from, next to Play or in the player's Sources; it's remembered.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.5-67/Yorin-Friends.ipa",
+          "size": 39471772,
           "minOSVersion": "17.0"
         }
       ]
