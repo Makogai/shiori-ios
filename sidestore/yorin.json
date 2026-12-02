@@ -17,12 +17,12 @@
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.3",
-          "buildVersion": "65",
-          "date": "2026-12-02T08:54:23Z",
-          "localizedDescription": "## Yorin 0.22.3 (65)\n\n- **Anime seasons:** anime pages show S1 · S2 · S3 · Movie above the episodes, built from AniList. Tap a season to load it from the same source; episode numbers restart per season. Settings › Library can group a show's seasons into one card.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.3-65/Yorin.ipa",
-          "size": 32976227,
+          "version": "0.22.4",
+          "buildVersion": "66",
+          "date": "2026-12-02T09:49:25Z",
+          "localizedDescription": "## Yorin 0.22.4 (66)\n\n- **Stremio add-ons for anime:** add-ons like Torrentio can now serve anime episodes too, per season. Anime › Sources lists your add-ons with a \"Use for anime\" switch; streams show up next to your anime sources, marked Sub or Dub.\n",
+          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.4-66/Yorin.ipa",
+          "size": 33016341,
           "minOSVersion": "17.0"
         }
       ]
