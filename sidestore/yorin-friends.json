@@ -1,28 +1,28 @@
 {
   "name": "Yorin Friends",
-  "identifier": "com.makogai.yorin.source.yorin-friends",
+  "identifier": "app.yorin.source.yorin-friends",
   "subtitle": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
   "description": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
-  "iconURL": "https://raw.githubusercontent.com/Makogai/shiori-ios/main/sidestore/yorin-icon.png",
-  "website": "https://github.com/Makogai/shiori-ios",
+  "iconURL": "https://raw.githubusercontent.com/yorinapp/yorin-ios/main/sidestore/yorin-icon.png",
+  "website": "https://github.com/yorinapp/yorin-ios",
   "tintColor": "#6E56CF",
   "apps": [
     {
       "name": "Yorin Friends",
-      "bundleIdentifier": "com.makogai.Yorin.Friends",
-      "developerName": "Makogai",
+      "bundleIdentifier": "app.yorin.ios.friends",
+      "developerName": "Yorin",
       "subtitle": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
       "localizedDescription": "Your nights, in one ring. Manga, anime and more, read and watched in one app.",
-      "iconURL": "https://raw.githubusercontent.com/Makogai/shiori-ios/main/sidestore/yorin-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/yorinapp/yorin-ios/main/sidestore/yorin-icon.png",
       "tintColor": "#6E56CF",
       "versions": [
         {
-          "version": "0.22.7",
-          "buildVersion": "69",
-          "date": "2026-12-02T22:18:11Z",
-          "localizedDescription": "## Yorin 0.22.7 (69)\n\n- **Your account at the top of Settings:** your picture, name and when you last synced, with a Friends row right under it and a badge for new recommendations and friend requests.\n- **From friends:** titles your friends recommend show up at the top of your library. Tap to open, or mark them seen.\n- **Recents everywhere:** what you read or watched on another device now shows up in Recents and Continue reading/watching, in the right order.\n- **What's new, properly:** a short animated tour of Yorin accounts, including where to turn it on.\n",
-          "downloadURL": "https://github.com/Makogai/shiori-ios/releases/download/v0.22.7-69/Yorin-Friends.ipa",
-          "size": 40224233,
+          "version": "0.22.8",
+          "buildVersion": "70",
+          "date": "2026-12-03T07:40:45Z",
+          "localizedDescription": "## Yorin 0.22.8 (70)\n\n**Yorin has its final name.** This version uses Yorin's final app ID (`app.yorin.ios`), so it installs as a new app next to the old one instead of replacing it. This is a one-time move: from here on, updates install in place again.\n\n- **Bring your library:** sign in to your Yorin account, or restore a backup from the old app in Settings › Backup and restore. Once everything is there, delete the old app.\n- **Add your sources:** Yorin comes with no built-in sources. Go to Browse › Sources › Add a repository and paste a repository's URL. Extensions you already have keep updating.\n- **Join the community:** Settings › About now links to our Discord and GitHub. Yorin is open source, under the Apache 2.0 licence.\n",
+          "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.22.8-70/Yorin-Friends.ipa",
+          "size": 40224906,
           "minOSVersion": "17.0"
         }
       ]
